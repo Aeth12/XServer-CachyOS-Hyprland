@@ -11,10 +11,10 @@ you'll find an installation script named install.sh that will configure everythi
 # A Sleek and Beautiful WM Config (if you consider it)
 <img width="1920" height="1080" alt="20261206_17h10m48s_grim" src="https://github.com/user-attachments/assets/ff2e7aaf-aa62-4f15-8918-77f050355b20" />
 
-# A Slated Hyprlauncher Config.
+# The Default CachyOS Alacritty and Fish Config, Reimagined.
 <img width="1920" height="1080" alt="20261206_17h10m51s_grim" src="https://github.com/user-attachments/assets/bfe5b119-0985-4db9-adff-884a7a5c31c7" />
 
-# The Default CachyOS Alacritty and Fish Config, Reimagined.
+# A Slated Hyprlauncher Config.
 <img width="1920" height="1080" alt="20261206_17h11m04s_grim" src="https://github.com/user-attachments/assets/f5be928a-b053-4e2f-88ee-90d8890b33c2" />
 
 # A Minimal Power Mode Switcher,Power Menu and Other Stuff Like WiFi switcher.
