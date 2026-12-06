@@ -1,0 +1,131 @@
+@define-color bg_slate rgba(27, 36, 44, 0.82);
+@define-color surface_slate rgba(37, 49, 60, 0.90);
+@define-color border_emerald rgba(0, 204, 136, 0.35);
+@define-color fg_text #d8e2e8;
+@define-color fg_muted #8b9bb4;
+@define-color accent_emerald #00cc88;
+@define-color accent_teal #2ec27e;
+@define-color accent_red #e06c75;
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", monospace;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: @fg_text;
+}
+
+#image, #workspaces, #mpris, #clock, #tray,
+#cpu, #memory, #pulseaudio, #network, #custom-power {
+    background-color: @bg_slate;
+    color: @fg_text;
+    border: 1px solid @border_emerald;
+    border-radius: 10px;
+    padding: 4px 12px;
+    margin: 0 2px;
+}
+
+#image { padding: 4px 10px; }
+
+#workspaces { padding: 2px 6px; }
+#workspaces button { color: @fg_muted; padding: 2px 8px; margin: 2px; border-radius: 7px; background: transparent; }
+#workspaces button:hover { background-color: @surface_slate; color: @fg_text; }
+#workspaces button.active { background-color: @accent_emerald; color: #11181e; font-weight: bold; }
+#workspaces button.urgent { background-color: @accent_red; color: #11181e; }
+
+/* Music Player Pill */
+#mpris {
+    color: @accent_emerald;
+    font-weight: 600;
+}
+#mpris.paused {
+    color: @fg_muted;
+}
+
+/* System Tray (Background Apps) */
+#tray {
+    padding: 4px 10px;
+}
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: @accent_red;
+}
+
+#clock { color: @accent_emerald; font-weight: bold; }
+#cpu { color: @accent_teal; }
+#memory { color: #56b6c2; }
+#pulseaudio.muted { color: @fg_muted; }
+#network.disconnected { color: @accent_red; }
+
+/* iOS 27 Battery Group Wrapper */
+#battery-pill {
+    background-color: transparent;
+    margin: 0 3px;
+}
+
+/* Main Battery Body (Centered text + fixed horizontal proportions) */
+#custom-battery,
+#custom-battery.normal {
+    background-color: #ffffff;
+    color: #11181e;
+    border-radius: 8px;
+    min-width: 34px;
+    padding: 3px 6px;
+    margin: 4px 0;
+    font-weight: 800;
+    font-size: 12px;
+    box-shadow: none;
+}
+
+#custom-battery.warning {
+    background-color: #ff9500;
+    color: #1a0f00;
+    box-shadow: none;
+}
+
+#custom-battery.critical {
+    background-color: #ff3b30;
+    color: #ffffff;
+    box-shadow: none;
+}
+
+#custom-battery.charging {
+    background-color: #34c759;
+    color: #ffffff;
+    box-shadow: none;
+}
+
+/* iOS 27 D-Shaped Terminal Nub on the Right (Compact & Proportional) */
+#custom-battery-nub,
+#custom-battery-nub.normal {
+    font-size: 4px;
+    background-color: #ffffff;
+    border-radius: 0 3px 3px 0;
+    min-width: 3px;
+    padding: 0;
+    margin: 13px 0 13px 2px;
+}
+
+#custom-battery-nub.warning {
+    background-color: #ff9500;
+}
+
+#custom-battery-nub.critical {
+    background-color: #ff3b30;
+}
+
+#custom-battery-nub.charging {
+    background-color: #34c759;
+}
+
+#custom-power { color: @accent_red; padding: 4px 13px 4px 12px; }
+#custom-power:hover { background-color: @accent_red; color: #11181e; }

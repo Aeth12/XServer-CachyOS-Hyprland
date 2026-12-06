@@ -1,0 +1,132 @@
+/* CachyOS Deep Slate & Emerald Theme for Nemo (Clean Override) */
+@define-color bg_slate #1b242c;
+@define-color sidebar_slate #151d24;
+@define-color surface_slate #25313c;
+@define-color border_emerald rgba(0, 204, 136, 0.30);
+@define-color fg_text #d8e2e8;
+@define-color fg_muted #8b9bb4;
+@define-color accent_emerald #00cc88;
+
+/* Strip default GTK square window shadows/borders so Hyprland rounds corners cleanly */
+.nemo-window, .nemo-window decoration {
+    background-color: @bg_slate;
+    color: @fg_text;
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+
+/* Top Menu Bar & Toolbar */
+.nemo-window menubar,
+.nemo-window toolbar,
+.nemo-window .primary-toolbar {
+    background-color: @sidebar_slate;
+    background-image: none;
+    color: @fg_text;
+    border: none;
+    border-bottom: 1px solid @border_emerald;
+    box-shadow: none;
+    padding: 4px 6px;
+}
+
+/* Fix ALL Toolbar, Pathbar, and Statusbar Buttons (No More White Boxes) */
+.nemo-window button,
+.nemo-window toolbar button,
+.nemo-window .path-bar button,
+.nemo-window statusbar button {
+    background-color: @surface_slate;
+    background-image: none;
+    color: @fg_text;
+    border: 1px solid rgba(53, 70, 86, 0.8);
+    border-radius: 8px;
+    box-shadow: none;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+    padding: 4px 10px;
+    margin: 0 2px;
+}
+
+.nemo-window button:hover,
+.nemo-window toolbar button:hover,
+.nemo-window .path-bar button:hover {
+    background-color: #2f3e4c;
+    border-color: @accent_emerald;
+    color: #ffffff;
+}
+
+.nemo-window button:checked,
+.nemo-window button:active,
+.nemo-window .path-bar button:checked {
+    background-color: @accent_emerald;
+    border-color: @accent_emerald;
+    color: #11181e;
+    font-weight: bold;
+}
+
+.nemo-window button:disabled {
+    background-color: rgba(37, 49, 60, 0.45);
+    color: @fg_muted;
+    border-color: transparent;
+}
+
+/* Search / Location Entry Bar */
+.nemo-window entry {
+    background-color: @surface_slate;
+    background-image: none;
+    color: #ffffff;
+    border: 1px solid @border_emerald;
+    border-radius: 8px;
+    box-shadow: none;
+    padding: 4px 10px;
+}
+
+/* Left Sidebar (Remove White Outline Box) */
+.nemo-window .sidebar,
+.nemo-window .sidebar scrolledwindow,
+.nemo-window .sidebar viewport,
+.nemo-window .sidebar treeview,
+.nemo-places-sidebar {
+    background-color: @sidebar_slate;
+    color: @fg_text;
+    border: none;
+    outline: none;
+}
+
+.nemo-window paned > separator {
+    background-color: @border_emerald;
+    min-width: 1px;
+}
+
+.nemo-window .sidebar row:selected,
+.nemo-window .sidebar treeview:selected {
+    background-color: @accent_emerald;
+    color: #11181e;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* Main File View Area */
+.nemo-window .view,
+.nemo-window iconview,
+.nemo-window treeview {
+    background-color: @bg_slate;
+    color: @fg_text;
+    border: none;
+    outline: none;
+}
+
+.nemo-window .view:selected,
+.nemo-window iconview:selected,
+.nemo-window treeview:selected {
+    background-color: rgba(0, 204, 136, 0.25);
+    color: #ffffff;
+    border-radius: 8px;
+}
+
+/* Bottom Status Bar */
+.nemo-window statusbar {
+    background-color: @sidebar_slate;
+    color: @fg_muted;
+    border-top: 1px solid @border_emerald;
+    padding: 2px 6px;
+}
