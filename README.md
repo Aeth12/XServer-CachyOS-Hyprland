@@ -55,3 +55,23 @@ sudo systemctl disable greetd
 sudo systemctl enable your_lm_of_choice
 
 sudo reboot
+
+
+
+
+## ⚡ Quick Install
+
+> **Note:** Built specifically for **CachyOS / Arch Linux** running **Hyprland (Lua config)**. Back up any existing `~/.config` files before running the installer.
+
+1. **Clone the repository and run `install.sh`:**
+   ```bash
+   git clone https://github.com
+   cd XServer-CachyOS-Hyprland/dotfiles
+   chmod +x install.sh
+   ./install.sh
+   ```
+
+2. **Reboot your system** to apply the ReGreet login screen, GTK dark slate theme, and Waybar layout:
+   ```bash
+   sudo reboot
+   ```
