@@ -36,10 +36,8 @@ the config should be something like this :
 
 // //
 
-[commands]
-reboot = [ "systemctl", "reboot" ]
-poweroff = [ "systemctl", "poweroff" ]
 [background]
+
 path = "/usr/share/wallpapers/cachyos-wallpapers/CachyOS_Moon.jpg"
 
 fit = "Fill"
