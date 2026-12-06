@@ -39,12 +39,20 @@
 
 ## 📸 Preview Screenshots
 
-* **Desktop Preview:** `https://github.com`
-* **Terminal Preview:** `https://github.com`
-* **Nemo Preview:** `https://github.com`
-* **Hyprlauncher Preview:** `https://github.com`
-* **Hyprlock Preview:** `https://github.com`
-* **Power Mode & Menu:** `https://github.com`, `https://github.com`
+* **Desktop Preview:**
+<img width="1920" height="1080" alt="GrimSShot" src="https://github.com/user-attachments/assets/97d5c267-9bc2-4ec0-96db-6bb1ad4138a3" />
+* **Terminal Preview:**
+<img width="1920" height="1080" alt="GrimSShot" src="https://github.com/user-attachments/assets/bfdaaf2f-9b42-4aea-bdb9-53a8d84bf2a6" />
+* **Nemo Preview:**
+<img width="1920" height="1080" alt="GrimSShot" src="https://github.com/user-attachments/assets/bf4292bf-8a5e-430f-8a88-645f1a149474" />
+* **Hyprlauncher Preview:**
+<img width="1920" height="1080" alt="GrimSShot" src="https://github.com/user-attachments/assets/63e4c4c3-b468-4a7b-a9a7-7e6d3dc032cd" />
+* **Hyprlock Preview:**
+<img width="1720" height="1000" alt="hyprlock-preview-11" src="https://github.com/user-attachments/assets/3510ebe8-15a8-472f-8f0c-f6d94ad42e2e" />
+* **Power Mode & Menu:**
+<img width="1920" height="1080" alt="GrimSShot" src="https://github.com/user-attachments/assets/82c6e660-e9e0-4bcf-aaaf-e781314f534d" />
+<img width="1920" height="1080" alt="GrimSShot" src="https://github.com/user-attachments/assets/d54917ce-8c39-4fe9-b543-2719d6bc1a13" />
+
 
 *(Full embedded image tags for these preview links can be added directly from your repository asset URLs).*
 
