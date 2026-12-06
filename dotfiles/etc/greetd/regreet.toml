@@ -1,9 +1,0 @@
-[commands]
-reboot = [ "systemctl", "reboot" ]
-poweroff = [ "systemctl", "poweroff" ]
-[background]
-path = $HOME/Downloads/image.png"
-fit = "Fill"
-
-[GTK]
-application_prefer_dark_theme = true
