@@ -1,4 +1,4 @@
-# Vibecoded CachyOS hyprland rice
+# CachyOS hyprland rice
 
 
 
