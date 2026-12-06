@@ -1,0 +1,105 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 4,
+
+    "modules-left": ["custom/cachy", "hyprland/workspaces", "hyprland/window"],
+    "modules-center": ["clock"],
+    "modules-right": ["cpu", "memory", "pulseaudio", "network", "group/battery-pill", "custom/power"],
+
+    "custom/cachy": {
+        "format": " ",
+        "tooltip-format": "App Launcher",
+        "on-click": "pkill hyprlauncher || hyprlauncher"
+    },
+
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "on-click": "activate",
+        "sort-by-number": true
+    },
+
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 40,
+        "separate-outputs": true
+    },
+
+    "clock": {
+        "format": "  {:%H:%M  •  %a, %b %d}",
+        "tooltip-format": "<tt>{calendar}</tt>"
+    },
+
+    "cpu": {
+        "format": " {usage}%",
+        "interval": 2
+    },
+
+    "memory": {
+        "format": " {used:0.2f}",
+        "interval": 2
+    },
+
+    "custom/toolbox": {
+        "format": "",
+        "tooltip-format": "Quick Toolbox (Emoji, Color Picker, Snip & More)",
+        "on-click": "pkill -f toolbox-popup.py || python3 $HOME/.config/waybar/scripts/toolbox-popup.py"
+    },
+
+    "backlight": {
+        "format": " {percent}%",
+        "on-click": "pkill -f brightness-popup.py || python3 $HOME/.config/waybar/scripts/brightness-popup.py",
+        "on-scroll-up": "brightnessctl set 5%+",
+        "on-scroll-down": "brightnessctl set 5%-",
+        "tooltip-format": "Brightness: {percent}%\nClick for Slider & Night Light"
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": " Muted",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol",
+        "on-scroll-up": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+",
+        "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+    },
+
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-ethernet": " Wired",
+        "format-disconnected": " Offline",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)\n{ipaddr}",
+        "on-click": "$HOME/.config/waybar/scripts/wifi-menu.sh"
+    },
+
+    "group/battery-pill": {
+        "orientation": "horizontal",
+        "modules": ["custom/battery", "custom/battery-nub"]
+    },
+
+    "custom/battery": {
+        "exec": "$HOME/.config/waybar/scripts/battery.sh",
+        "return-type": "json",
+        "interval": 2,
+        "on-click": "$HOME/.config/waybar/scripts/power-menu.sh"
+    },
+
+    "custom/battery-nub": {
+        "exec": "$HOME/.config/waybar/scripts/battery.sh",
+        "return-type": "json",
+        "format": " ",
+        "interval": 2,
+        "tooltip": false
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "tooltip-format": "Power Menu",
+        "on-click": "$HOME/.config/waybar/scripts/system-power.sh"
+    }
+}
