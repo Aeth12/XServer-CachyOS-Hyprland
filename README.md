@@ -28,15 +28,28 @@ you'll find an installation script named install.sh that will configure everythi
 You can just use waypaper bro 😭😭
 # How to change the wallpaper on ReGreet (the login manager)
 use your favorite text editor, for example (and do it with elevated privilege,if not you cant write on it since its read-only) :
-sudo nano /etc/greetd/regreet.toml
+
+
+"sudo nano /etc/greetd/regreet.toml"
+
 the config should be something like this :
+
 // //
+
 [commands]
 reboot = [ "systemctl", "reboot" ]
 poweroff = [ "systemctl", "poweroff" ]
 [background]
 path = "/usr/share/wallpapers/cachyos-wallpapers/CachyOS_Moon.jpg"
+
 fit = "Fill"
+
 // //
+
 change "path" to your wallpapers path and fit to whatever mode you want like "Cover" or "Fill"
 # How to change your system login manager :
+sudo systemctl disable greetd
+
+sudo systemctl enable your_lm_of_choice
+
+sudo reboot
