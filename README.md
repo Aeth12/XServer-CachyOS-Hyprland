@@ -20,3 +20,23 @@ you'll find an installation script named install.sh that will configure everythi
 # A Minimal Power Mode Switcher,Power Menu and Other Stuff Like WiFi switcher.
 <img width="1920" height="1080" alt="20261206_17h11m16s_grim" src="https://github.com/user-attachments/assets/ceb68fbe-6ca1-4a1b-9f0e-a076978d4985" />
 <img width="1920" height="1080" alt="20261206_17h11m32s_grim" src="https://github.com/user-attachments/assets/753105a5-2673-49a5-8088-b980b13e617b" />
+
+
+# Tutorials :
+// // // // // // //
+# How to change the wallpaper :
+You can just use waypaper bro 😭😭
+# How to change the wallpaper on ReGreet (the login manager)
+use your favorite text editor, for example (and do it with elevated privilege,if not you cant write on it since its read-only) :
+sudo nano /etc/greetd/regreet.toml
+the config should be something like this :
+// //
+[commands]
+reboot = [ "systemctl", "reboot" ]
+poweroff = [ "systemctl", "poweroff" ]
+[background]
+path = "/usr/share/wallpapers/cachyos-wallpapers/CachyOS_Moon.jpg"
+fit = "Fill"
+// //
+change "path" to your wallpapers path and fit to whatever mode you want like "Cover" or "Fill"
+# How to change your system login manager :
