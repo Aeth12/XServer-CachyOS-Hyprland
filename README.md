@@ -1,9 +1,9 @@
-# CachyOS Hyprland Rice
+# 💿 CachyOS Hyprland Rice
 
 // // //
 
-/-only for hyprland and lua (not hyprlang) except for the nemo,waybar and other stuff.
-/-you'll find an installation script named install.sh that will configure everything for you if you're a lazy ahh like me
+>only for hyprland and lua (not hyprlang) except for the nemo,waybar and other stuff.
+>you'll find an installation script named install.sh that will configure everything for you if you're a lazy ahh like me
 
 
 # Preview screenshots :
@@ -22,11 +22,13 @@
 <img width="1920" height="1080" alt="20261206_17h11m32s_grim" src="https://github.com/user-attachments/assets/753105a5-2673-49a5-8088-b980b13e617b" />
 
 
-# Tutorials :
+# 💡 Tutorials :
 // // // // // // //
-# How to change the wallpaper :
+# 🖼️ How to change the wallpaper :
 You can just use waypaper bro 😭😭
-# How to change the wallpaper on ReGreet (the login manager)
+
+
+# 🖼️🔒 How to change the wallpaper on ReGreet (the login manager)
 use your favorite text editor, for example (and do it with elevated privilege,if not you cant write on it since its read-only) :
 
 
@@ -45,7 +47,9 @@ fit = "Fill"
 // //
 
 change "path" to your wallpapers path and fit to whatever mode you want like "Cover" or "Fill"
-# How to change your system login manager :
+
+
+# 🔐 How to change your system login manager :
 sudo systemctl disable greetd
 
 sudo systemctl enable your_lm_of_choice
