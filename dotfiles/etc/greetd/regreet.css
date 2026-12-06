@@ -1,0 +1,126 @@
+/* CachyOS Deep Slate & Emerald Palette for ReGreet (GTK4) */
+@define-color bg_slate #1b242c;
+@define-color surface_slate #25313c;
+@define-color border_slate #354656;
+@define-color fg_text #d8e2e8;
+@define-color fg_bright #ffffff;
+@define-color accent_emerald #00cc88;
+@define-color accent_red #e06c75;
+
+window, window.background {
+    background-color: transparent;
+    color: @fg_text;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+
+/* Main Login Card & Top Clock Bar */
+frame.background, box.background {
+    background-color: alpha(@bg_slate, 0.85);
+    color: @fg_text;
+    border: 1px solid alpha(@accent_emerald, 0.40);
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: none;
+}
+
+frame.background.top {
+    border-radius: 0 0 12px 12px;
+    border-top: none;
+    padding: 6px 16px;
+}
+
+/* Password Input Box */
+entry, passwordentry {
+    background-color: @surface_slate;
+    background-image: none;
+    color: @fg_bright;
+    border: 1px solid @border_slate;
+    border-radius: 8px;
+    padding: 8px 12px;
+    caret-color: @accent_emerald;
+}
+
+entry:focus, passwordentry:focus {
+    border-color: @accent_emerald;
+}
+
+/* Force ALL Buttons, User Switcher & Session Dropdowns to Dark Slate */
+button,
+dropdown button,
+combobox button,
+menubutton button {
+    background-color: @surface_slate;
+    background-image: none;
+    color: @fg_text;
+    border: 1px solid @border_slate;
+    border-radius: 8px;
+    padding: 8px 14px;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+button:hover,
+dropdown button:hover,
+combobox button:hover {
+    background-color: #2f3e4c;
+    border-color: @accent_emerald;
+    color: @fg_bright;
+}
+
+/* Login Button */
+button.suggested-action {
+    background-color: @accent_emerald;
+    background-image: none;
+    color: #11181e;
+    font-weight: bold;
+    border: none;
+}
+
+button.suggested-action:hover {
+    background-color: #2ec27e;
+}
+
+/* Bottom Reboot & Power Off Icon Buttons */
+button.destructive-action {
+    background-color: alpha(@surface_slate, 0.90);
+    background-image: none;
+    color: @accent_red;
+    border: 1px solid alpha(@accent_red, 0.50);
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-size: 16px;
+}
+
+button.destructive-action:hover {
+    background-color: @accent_red;
+    color: #11181e;
+}
+
+/* Dropdown Popover Menus (User & Session Lists) */
+popover,
+popover contents,
+popover listview,
+popover row {
+    background-color: @bg_slate;
+    background-image: none;
+    color: @fg_text;
+    border-radius: 10px;
+}
+
+popover contents {
+    border: 1px solid @accent_emerald;
+    padding: 4px;
+}
+
+popover row:hover,
+popover row:selected {
+    background-color: @accent_emerald;
+    color: #11181e;
+    font-weight: bold;
+}
+
+label.error, .error {
+    color: @accent_red;
+    font-weight: bold;
+}
