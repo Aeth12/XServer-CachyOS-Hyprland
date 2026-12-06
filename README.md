@@ -43,8 +43,14 @@
 ### 🐚 Default CachyOS Alacritty & Fish, Reimagined
 <img width="1920" height="1080" alt="Terminal Preview" src="https://github.com/user-attachments/assets/bfe5b119-0985-4db9-adff-884a7a5c31c7" />
 
+### 📁 Frosted Dark-Slate Nemo File Manager
+<img width="1920" height="1080" alt="Nemo Preview" src="https://github.com/user-attachments/assets/0d92b5ca-5640-4e83-88d8-d7c802ab62c5" />
+
 ### 🚀 Frosted Slate Hyprlauncher
 <img width="1920" height="1080" alt="Hyprlauncher Preview" src="https://github.com/user-attachments/assets/f5be928a-b053-4e2f-88ee-90d8890b33c2" />
+
+### 🔐 Xiaomi HyperOS Clock & Live iOS 27 Battery Hyprlock
+<img width="1720" height="1000" alt="Hyprlock Preview" src="https://github.com/user-attachments/assets/47cb6aae-29cd-469c-afa3-8b893abf94f8" />
 
 ### ⚡ Minimal Power Mode Switcher, Power Menu & Wi-Fi Popup
 <img width="1920" height="1080" alt="Power Mode Switcher" src="https://github.com/user-attachments/assets/ceb68fbe-6ca1-4a1b-9f0e-a076978d4985" />
