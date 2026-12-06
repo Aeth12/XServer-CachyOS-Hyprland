@@ -4,8 +4,12 @@
 
 *A frosted dark-slate & CachyOS emerald desktop rice built around **Hyprland (Lua)**, **Waybar**, **Nemo**, **Wofi**, **Hyprlock**, and **ReGreet**.*
 
-![CachyOS](https://shields.io)
-![Hyprland](https://shields.io)
+<p align="center">
+  <img src="dotfiles/config/waybar/logo.svg" alt="CachyOS Logo" width="54" height="54" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Hyprland Logo" width="54" height="54" />
+</p>
+
 
 </div>
 
